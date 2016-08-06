@@ -1,0 +1,20 @@
+Title: BrickTrail
+Author: Auios
+Thank you to Eagle517 and Buddy for providing information, resources, and assistance
+
+Version: 1.0
+Description:
+Leave a trail of spam behind you as you travel around the world!
+
+/TrailStart 		Start brick trail
+/TrailStop 			Stop brick trail
+/TrailToggle 		Enables/Disables BrickTrail
+/TrailStopAll 		Stops all trails in the server
+/TrailPermission # 	Set BrickTrail server permission level #(0 - 4)
+/TrailHelp 			Display information and usage on BrickTrail
+
+0		Disabled for all
+1		Host only
+2		SA+ only
+3		A+ only
+4		Everyone
